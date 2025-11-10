@@ -1,0 +1,32 @@
+[
+  {
+    "imagem": "./assets/Fusca.JPG",
+    "placa": "ABC-1234",
+    "modelo": "Fusca",
+    "status": "Ativo"
+  },
+  {
+    "imagem": "./assets/Civic.jpg",
+    "placa": "XYZ-9876",
+    "modelo": "Civic",
+    "status": "Ativo"
+  },
+  {
+    "imagem": "./assets/gol.jpg",
+    "placa": "KLM-4567",
+    "modelo": "Gol",
+    "status": "Inativo"
+  },
+  {
+    "imagem": "./assets/corollagr.jpg",
+    "placa": "QWE-1122",
+    "modelo": "Corolla",
+    "status": "Ativo"
+  },
+  {
+    "imagem": "./assets/Onix.jpg",
+    "placa": "RTY-3344",
+    "modelo": "Onix",
+    "status": "Ativo"
+  }
+]

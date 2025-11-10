@@ -1,0 +1,14 @@
+:root {
+  --bg: #f2f2f2;
+  --card: #ffffff;
+  --text: #1a1a1a;
+  --accent-green: #22b573;
+  --muted: #e0e0e0;
+  --btn-dark: #d4d4d4;
+  --btn-green: #22b573;
+}
+
+body {
+  background: linear-gradient(180deg, var(--muted), #fff 70%);
+  color: var(--text);
+}
