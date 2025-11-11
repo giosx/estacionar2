@@ -206,4 +206,25 @@ footer {
 
 .paragraph-footer{
   color: #22b573;
+
+/* BOTÃO DE TEMA */
+.btn-tema {
+  background-color: var(--btn-dark);
+  color: var(--text);
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  margin-left: 12px;
+  box-shadow: var(--shadow);
+}
+
+.btn-tema:hover {
+  background-color: var(--btn-green);
+  color: #fff;
+  transform: scale(1.05);
+}
+
 }
